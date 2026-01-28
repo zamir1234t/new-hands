@@ -29,7 +29,7 @@ def detect_hands(frame):
                 hand_landmarks,
                 mp_hands.HAND_CONNECTIONS
             )
-    
+    # тут мы возвращаем кадр
     return frame
 while True:
     ret, frame = cap.read()
